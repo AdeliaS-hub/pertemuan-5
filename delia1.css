@@ -1,0 +1,14 @@
+h1 {
+    font-size: 40px;
+    font-weight: 600;
+    color: bisque;
+}
+h2 {
+    font-size: 35px;
+    color: crimson;
+}
+p {
+    font-size: 45px;
+    color: mediumpurple;
+    padding: 10px;
+}
